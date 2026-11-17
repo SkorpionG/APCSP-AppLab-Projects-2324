@@ -1,26 +1,32 @@
 import js from "@eslint/js";
-import html from "eslint-plugin-html";
+import globals from "globals";
+import eslintPluginPrettier from "eslint-plugin-prettier/recommended";
 
 export default [
   js.configs.recommended,
+  eslintPluginPrettier,
   {
-    plugins: {
-      html,
-    },
+    files: ["src/**/*.js"],
     languageOptions: {
       ecmaVersion: "latest",
       sourceType: "module",
       globals: {
-        document: "readonly",
-        window: "readonly",
-        localStorage: "readonly",
-        console: "readonly",
-        setTimeout: "readonly"
+        ...globals.browser,
+        ...globals.es2021,
       },
     },
     rules: {
       "no-unused-vars": "warn",
-      "no-console": "off",
+      "no-undef": "error",
+    },
+  },
+  {
+    files: ["*.{js,mjs,cjs}"],
+    languageOptions: {
+      globals: {
+        ...globals.node,
+      },
+      sourceType: "module",
     },
   },
 ];

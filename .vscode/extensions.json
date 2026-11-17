@@ -1,3 +1,9 @@
 {
-  "recommendations": ["ms-vscode.live-server", "ritwickdey.liveserver"]
+  "recommendations": [
+    "ms-vscode.live-server",
+    "ritwickdey.liveserver",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "editorconfig.editorconfig"
+  ]
 }

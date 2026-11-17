@@ -1,11 +1,12 @@
 {
   "name": "apcsp-applab-projects-2324",
   "version": "1.0.0",
-  "description": "",
-  "main": "src/script.js",
+  "description": "A showcase website for AP Computer Science Principles App Lab projects created during the 2023-2024 school year.",
+  "private": true,
+  "type": "module",
   "scripts": {
-    "format": "prettier --write \"**/*.{js,css,html,md}\"",
-    "format:check": "prettier --check \"**/*.{js,css,html,md}\"",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "lint": "eslint \"src/**/*.js\"",
     "lint:fix": "eslint \"src/**/*.js\" --fix",
     "prepare": "husky",
@@ -15,20 +16,27 @@
     "type": "git",
     "url": "git+https://github.com/SkorpionG/APCSP-AppLab-Projects-2324.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "module",
+  "keywords": [
+    "apcsp",
+    "applab",
+    "showcase",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "SkorpionG",
   "bugs": {
     "url": "https://github.com/SkorpionG/APCSP-AppLab-Projects-2324/issues"
   },
   "homepage": "https://github.com/SkorpionG/APCSP-AppLab-Projects-2324#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.6.0",
-    "eslint-plugin-html": "^8.1.4",
+    "eslint": "^10.15.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.7",
+    "globals": "^17.14.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.0.8",
-    "prettier": "^3.8.5"
+    "lint-staged": "^17.6.1",
+    "prettier": "^3.10.1"
   }
 }

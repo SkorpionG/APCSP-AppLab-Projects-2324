@@ -1,72 +1,95 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <!-- Primary Meta Tags -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="A collection of my awesome projects that I have created during my AP Computer Science Principle class throughout the year of 2023 to 2024 in high school. Build with HTML, CSS, and JavaScript by William Chou."
+      content="A collection of projects created during AP Computer Science Principles (2023-2024), built with HTML, CSS, and JavaScript."
     />
     <meta name="author" content="William Chou" />
     <meta name="creator" content="William Chou" />
     <meta name="publisher" content="William Chou" />
     <meta name="application-name" content="APCSP Project Showcase" />
-    <meta name="keywords" content="code.org, AP Computer Science Principle" />
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="./public/favicon.png" />
+    <meta name="keywords" content="code.org, AP Computer Science Principles, App Lab" />
 
-    <!-- Search Engine Indexing (Disabled/Commented Out) -->
-    <!-- <meta name="robots" content="index, follow" /> -->
+    <!-- Search Engine Indexing -->
     <meta name="robots" content="noindex, nofollow" />
+    <!-- <meta name="robots" content="index, follow" /> -->
+    <link rel="canonical" href="https://skorpiong.github.io/APCSP-AppLab-Projects-2324/" />
 
     <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://skorpiong.github.io/APCSP-AppLab-Projects-2324/" />
     <meta property="og:title" content="AP CSP Project Showcase" />
     <meta
       property="og:description"
-      content="A collection of my awesome projects that I have created during my AP Computer Science Principle class throughout the year of 2023 to 2024 in high school. Build with HTML, CSS, and JavaScript by William Chou."
+      content="A collection of projects created during AP Computer Science Principles (2023-2024), built with HTML, CSS, and JavaScript."
     />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="./public/og-image.png" />
+    <meta
+      property="og:image"
+      content="https://skorpiong.github.io/APCSP-AppLab-Projects-2324/public/og-image.png"
+    />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="AP CSP Project Showcase banner featuring HTML, CSS, and JavaScript"
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="AP CSP Project Showcase" />
 
-    <!-- Twitter Card -->
+    <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://skorpiong.github.io/APCSP-AppLab-Projects-2324/" />
     <meta name="twitter:title" content="AP CSP Project Showcase" />
     <meta
       name="twitter:description"
-      content="A collection of my awesome projects that I have created during my AP Computer Science Principle class throughout the year of 2023 to 2024 in high school. Build with HTML, CSS, and JavaScript by William Chou."
+      content="A collection of projects created during AP Computer Science Principles (2023-2024), built with HTML, CSS, and JavaScript."
     />
-    <meta name="twitter:image" content="./public/twitter-image.png" />
+    <meta
+      name="twitter:image"
+      content="https://skorpiong.github.io/APCSP-AppLab-Projects-2324/public/twitter-image.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="AP CSP Project Showcase banner featuring HTML, CSS, and JavaScript"
+    />
+
+    <!-- Favicons and App Icons -->
+    <link rel="icon" href="./public/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./public/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./public/apple-touch-icon.png" />
+    <link rel="manifest" href="./public/site.webmanifest" />
 
     <title>AP CSP Project Showcase</title>
-    <link rel="stylesheet" href="./src/style/styles.css" />
-    <link rel="stylesheet" href="./src/style/toggleSwitch.css" />
+
+    <!-- Stylesheets & Scripts -->
+    <link rel="stylesheet" href="./src/styles/styles.css" />
+    <link rel="stylesheet" href="./src/styles/toggleSwitch.css" />
+    <script type="module" src="./src/metadata-sync.js"></script>
   </head>
 
   <body>
     <header>
       <h1 id="website-title">AP Computer Science Principle Projects</h1>
       <p id="website-description">
-        A collection of my awesome projects that I have created during my AP
-        Computer Science Principle class throughout the year.
+        A collection of my awesome projects that I have created during my AP Computer Science
+        Principle class throughout the year.
       </p>
     </header>
     <main id="projects-container"></main>
 
     <form id="toggle-container">
       <label for="toggle-new-tab" class="switch">
-        <input
-          type="checkbox"
-          id="toggle-new-tab"
-          title="Open project in new tab"
-        />
+        <input type="checkbox" id="toggle-new-tab" title="Open project in new tab" />
         <span class="slider round"></span>
       </label>
       <span>Open project in new tab</span>
     </form>
 
-    <script type="module" src="./src/script.js" defer></script>
+    <script type="module" src="./src/script.js"></script>
     <script
       type="text/javascript"
       color="0,0,0"

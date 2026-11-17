@@ -14,8 +14,7 @@ export const projects = [
   },
   {
     title: "Planet Explorer",
-    description:
-      "This app lets you explore the eight planets of the solar system.",
+    description: "This app lets you explore the eight planets of the solar system.",
     image: "./public/assets/planet_explorer_thumbnail.png",
     url: "https://studio.code.org/projects/applab/KNoqYHL9nI_C-KUWjKAMiU9a7mr_qQ__tIzDfpof7-g",
   },
@@ -57,15 +56,13 @@ export const projects = [
   },
   {
     title: "Rock Paper Scissors",
-    description:
-      "Play against the computer, and the one who gets 10 wins first wins!",
+    description: "Play against the computer, and the one who gets 10 wins first wins!",
     image: "./public/assets/rock_paper_scissors_thumbnail.png",
     url: "https://studio.code.org/projects/applab/PwqCD-Cd-Oi3VMk5XhbJbu7M-MAC_DK0xqpTuqKwuc0",
   },
   {
     title: "RemindME",
-    description:
-      "An app that reminds you to do something by adding a reminder to a list.",
+    description: "An app that reminds you to do something by adding a reminder to a list.",
     image: "./public/assets/remind_me_thumbnail.png",
     url: "https://studio.code.org/projects/applab/PwqCD-Cd-Oi3VMk5XhbJbpu0l7aO05tMYsf2lvVkWbQ",
   },
@@ -90,22 +87,19 @@ export const projects = [
   },
   {
     title: "Quote Maker",
-    description:
-      "Type in a line of text, choose the size, font, and color, and get a new quote!",
+    description: "Type in a line of text, choose the size, font, and color, and get a new quote!",
     image: "./public/assets/quote_maker_thumbnail.png",
     url: "https://studio.code.org/projects/applab/KNoqYHL9nI_C-KUWjKAMiZEg1qR_n74b7q5F016miyQ",
   },
   {
     title: "Photo Encouragement App",
-    description:
-      "I don't know what this app is for, but I just want to keep it.",
+    description: "I don't know what this app is for, but I just want to keep it.",
     image: "./public/assets/photo_encouragement_app_thumbnail.png",
     url: "https://studio.code.org/projects/applab/PwqCD-Cd-Oi3VMk5XhbJblgM6plguu9hQa9kUFTuf8Y",
   },
   {
     title: "Music Player",
-    description:
-      "A simple music player that plays a default song that I don't know the name.",
+    description: "A simple music player that plays a default song that I don't know the name.",
     image: "./public/assets/music_player_thumbnail.png",
     url: "https://studio.code.org/projects/applab/PwqCD-Cd-Oi3VMk5XhbJbktrunUHKT4dNlIK2wxc1sM",
   },
@@ -124,8 +118,7 @@ export const projects = [
   },
   {
     title: "Gas Buddy",
-    description:
-      "Get the historical gas prices in 7 major U.S. cities, from 2003 to 2023.",
+    description: "Get the historical gas prices in 7 major U.S. cities, from 2003 to 2023.",
     image: "./public/assets/gas_buddy_thumbnail.png",
     url: "https://studio.code.org/projects/applab/PwqCD-Cd-Oi3VMk5XhbJbqKmgq7EZW95gBcrQpKnE6c",
   },
